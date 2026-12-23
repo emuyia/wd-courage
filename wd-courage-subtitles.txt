@@ -1,0 +1,475 @@
+[N_Intro_I01]
+@ ko=0-1 en=0-1 ja=0-0.9 zh-Hans=0-0.9
+ko: 뭐 해?
+en: What are you doing?
+ja: 何してるの？
+zh-Hans: 干嘛呢？
+zh-Hant: 幹嘛呢？
+@ ko=1-2.6 en=1-2.4 ja=0.95-2.6 zh-Hans=1-2.6
+ko: 뒤로 돌아보라니까!
+en: Turn around!
+ja: 後ろを振り向いてよ。
+zh-Hans: 让你回头看呢！
+zh-Hant: 叫你回頭看呢！
+
+[N_Intro_S01]
+@ ko=0-1.4 en=0-1.8 ja=0-1.7 zh-Hans=0-1.3
+ko: 어, 왔어?
+en: Oh, you're here.
+ja: あ、来たわね。
+zh-Hans: 嗯，来了？
+zh-Hant: 嗯，來了？
+@ ko=1.4-3 en=2-3.4 ja=2-3.4 zh-Hans=1.3-3.2
+ko: 여기 뒤쪽이야.
+en: Behind you!
+ja: こっちだよ。
+zh-Hans: 我在后面。
+zh-Hant: 我在後面。
+@ ko=3-4.9 en=3.5-4.9 ja=3.5-5.2 zh-Hans=3.2-5
+ko: 뒤로 돌아봐!
+en: Turn around!
+ja: 後ろを振り向いてみて。
+zh-Hans: 回头看。
+zh-Hant: 回頭看。
+
+[N_Intro_S02]
+@ ko=0-2.4 en=0-2.4 ja=0-2.4 zh-Hans=0-2.6
+ko: 잠깐 거기 있어. 내가 갈게.
+en: Wait there a sec. I'll come.
+ja: ちょっと待ってて！そっちに行くから！
+zh-Hans: 你在那边等一下，我过去找你。
+zh-Hant: 你在那邊等一下，我過去找你。
+@ ko=6.6-9.5 en=6.8-9.2 ja=6.7-9.1 zh-Hans=6.6-9.4
+ko: 담력 테스트 받을 준비는 다 한 거지?
+en: Are you ready to test your courage now?
+ja: 肝試しの準備はバッチリかな？
+zh-Hans: 你准备好接受胆量试炼了吧？
+zh-Hant: 你準備好接受膽量試煉了吧？
+@ ko=11.4-14.2 en=11.8-14.1 ja=11.2-14 zh-Hans=11.9-14
+ko: 뭐야? 왜 이렇게 얼어 있어?
+en: Hey, why do you look so stiff?
+ja: どうしたの？固まって。
+zh-Hans: 怎么？干嘛愣在那边？
+zh-Hant: 怎麼？幹嘛愣在那邊？
+@ ko=14.7-16 en=14.4-15.9 ja=14.2-16.4 zh-Hans=14.4-16.1
+ko: 긴장한 거야?
+en: Are you nervous?
+ja: もしかして緊張してる？
+zh-Hans: 太紧张了吗？
+zh-Hant: 太緊張了嗎？
+@ ko=17.7-19.4 en=17.8-19.4 ja=17.4-19.2 zh-Hans=17.5-19.2
+ko: 긴장 풀어.
+en: Relax a little.
+ja: リラックスして！
+zh-Hans: 放轻松。
+zh-Hant: 放輕鬆。
+@ ko=20.6-23.8 en=20.4-24.1 ja=19.5-23.7 zh-Hans=21.2-24
+ko: 가자. 가면서 몇 가지 말해줄게.
+en: Let's go. I'll tell you a few things on our way there.
+ja: 行こっか。歩きながら説明してあげる。
+zh-Hans: 走吧，边走边说，教你几件事。
+zh-Hant: 走吧，邊走邊說，教你幾件事。
+@ ko=24.6-29.8 en=25.1-29.3 ja=23.8-30.1 zh-Hans=25.5-30.1
+ko: 우선 너도 알겠지만, 이 테스트는 우리 동아리의 아주 오래된 전통이야.
+en: As you know, this test is an old tradition of our club.
+ja: 知ってると思うけど、このテストはうちの部で長く続いている伝統なの。
+zh-Hans: 首先，相信你也明白，这个试炼是我们社团非常悠久的传统。
+zh-Hant: 首先，相信你也明白，這個試煉是我們社團非常悠久的傳統。
+@ ko=29.8-34.4 en=30.5-34.4 ja=30.4-35 zh-Hans=30.1-34.4
+ko: 폐쇄된 창고에 들어가서 몇 가지 물건을 찾아오면 되는데,
+en: You just need to go into a closed storage room and find some items.
+ja: 閉鎖されている倉庫から、いくつか指定されたものを取ってくるのよ。
+zh-Hans: 只要在废弃的仓库找到几个物品就行了。
+zh-Hant: 只要在廢棄的倉庫找到幾個物品就行了。
+@ ko=34.6-37.2 en=35.2-37.3 ja=35.3-37.6 zh-Hans=35.4-37.2
+ko: 저기 창고 보이지?
+en: You see that storage room, right?
+ja: ほら、あそこ。見えるでしょ？
+zh-Hans: 看到那边的仓库了吧？
+zh-Hant: 看到那邊的倉庫了吧？
+@ ko=37.4-42.2 en=37.6-41.9 ja=37.8-42.3 zh-Hans=37.9-42.3
+ko: 오래된 전통인 만큼 가끔 이상한 사고가 나기도 한데.
+en: Since it's an old tradition, sometimes strange accidents happen in there.
+ja: 長い伝統だから、時には妙な事故もあったみたいよ。
+zh-Hans: 历史如此久的传统，有时候会发生一些意外。
+zh-Hant: 歷史如此久的傳統，有時候會發生一些意外。
+@ ko=44.4-48.9 en=45.1-48.4 ja=44.2-48.5 zh-Hans=45.3-49.1
+ko: 하… 담력 테스트하기엔 딱 좋은 날씨인데.
+en: Ooh, isn't it perfect weather for the courage test?
+ja: わぁ、今日は絶好の肝試し日和ね。
+zh-Hans: 啊，今天的天气刚好适合胆量试炼呢。
+zh-Hant: 啊，今天的天氣剛好適合膽量試煉呢。
+@ ko=49.4-52.4 en=50.5-52.5 ja=49.6-52.5 zh-Hans=49.6-52.4
+ko: 아무튼 그러니까 조심하라고.
+en: Anyway, be careful.
+ja: まあ、とにかく気をつけてね。
+zh-Hans: 总之，你可要小心一点哦。
+zh-Hant: 總之，你可要小心一點哦。
+@ ko=52.4-57.7 en=52.7-57.8 ja=52.9-57.5 zh-Hans=52.4-58.1
+ko: 창고 안에서 죽은 소녀가 아직도 저 안에 남아있다는 소문도 있으니까.
+en: There is a rumour that a girl who died in the storage room long ago is still there.
+ja: 倉庫で死んじゃった女の子が、まだあの中にいるって噂もあるから。
+zh-Hans: 有传闻说，那个死在仓库里的女孩还阴魂不散。
+zh-Hant: 有傳聞說，那個死在倉庫裡的女孩還陰魂不散。
+@ ko=57.8-62.2 en=58.6-63.2 ja=58.5-62 zh-Hans=58.9-62
+ko: 그 소녀의 말을 듣지 않으면…
+en: If you don't listen to what she says...
+ja: その女の子の言うことを聞かないと…
+zh-Hans: 如果不听从她的指示……
+zh-Hant: 如果不聽從她的指示……
+@ ko=64-67.5 en=65-67.4 ja=65.1-67.4 zh-Hans=63.7-67.6
+ko: 뭐야? 내가 너무 겁을 줬나?
+en: Wait, did I scare you?
+ja: ちょっと脅かしすぎたかな。
+zh-Hans: 干嘛？我是不是吓到你了？
+zh-Hant: 幹嘛？我是不是嚇到你了？
+@ ko=68.8-72.15 en=69.4-72.9 ja=69.6-72.3 zh-Hans=69-72.6
+ko: 자, 이게 창고에서 찾아야 할 물건들이야.
+en: Here, these are the items you should find in the storage room.
+ja: はい、これを倉庫から持ってきてね。
+zh-Hans: 好，那么这些就是你要在仓库找到的物品。
+zh-Hant: 好，那麼這些就是你要在倉庫找到的物品。
+@ ko=72.15-75.5 en=73-75.6 ja=72.4-75.7 zh-Hans=72.6-75.4
+ko: 여기 그림에 맞는 물건들을 찾아오면 돼.
+en: Find the items that match the drawings.
+ja: ここに書かれているものを見つけてくればいいの。
+zh-Hans: 只要找到图上的物品回来就行了。
+zh-Hant: 只要找到圖上的物品回來就行了。
+
+[Intro01]
+@ ko=1.5-3.8 ja=1.8-3.4 zh-Hans=1.8-3.4
+ko: 어, 왔어?
+en: Oh, you're here.
+ja: あ、来たわね。
+zh-Hans: 嗯，来了？
+zh-Hant: 嗯，來了？
+@ ko=4.4-6.8 en=0-2.4 ja=3.4-6.2 zh-Hans=3.4-6.2
+ko: 잠깐 거기 있어. 내가 갈게.
+en: Wait there a sec. I'll come.
+ja: ちょっと待ってて！そっちに行くから！
+zh-Hans: 你在那边等一下，我过去找你。
+zh-Hant: 你在那邊等一下，我過去找你。
+@ ko=10.8-14 en=6.8-9.2 ja=10.9-13.6 zh-Hans=10.9-13.6
+ko: 담력 테스트 받을 준비는 다 한 거지?
+en: Are you ready to test your courage now?
+ja: 肝試しの準備はバッチリかな？
+zh-Hans: 你准备好接受胆量试炼了吧？
+zh-Hant: 你準備好接受膽量試煉了吧？
+@ ko=15.3-18.7 en=11.8-14.1 ja=15.3-18.3 zh-Hans=15.3-18.3
+ko: 뭐야? 왜 이렇게 얼어 있어?
+en: Hey, why do you look so stiff?
+ja: どうしたの？固まって。
+zh-Hans: 怎么？干嘛愣在那边？
+zh-Hant: 怎麼？幹嘛愣在那邊？
+@ ko=18.9-20.4 en=14.4-15.9 ja=18.5-20.5 zh-Hans=18.5-20.5
+ko: 긴장한 거야?
+en: Are you nervous?
+ja: もしかして緊張してる？
+zh-Hans: 太紧张了吗？
+zh-Hant: 太緊張了嗎？
+@ ko=22-23.5 en=17.8-19.4 ja=21-23.5 zh-Hans=21-23.5
+ko: 긴장 풀어.
+en: Relax a little.
+ja: リラックスして！
+zh-Hans: 放轻松。
+zh-Hant: 放輕鬆。
+@ ko=23.5-28.1 en=20.4-24.1 ja=24.2-28 zh-Hans=24.2-28
+ko: 가자. 가면서 몇 가지 말해줄게.
+en: Let's go. I'll tell you a few things on our way there.
+ja: 行こっか。歩きながら説明してあげる。
+zh-Hans: 走吧，边走边说，教你几件事。
+zh-Hant: 走吧，邊走邊說，教你幾件事。
+@ ko=29-34.3 en=25.1-29.3 ja=30-34 zh-Hans=30-34
+ko: 우선 너도 알겠지만, 이 테스트는 우리 동아리의 아주 오래된 전통이야.
+en: As you know, this test is an old tradition of our club.
+ja: 知ってると思うけど、このテストはうちの部で長く続いている伝統なの。
+zh-Hans: 首先，相信你也明白，这个试炼是我们社团非常悠久的传统。
+zh-Hant: 首先，相信你也明白，這個試煉是我們社團非常悠久的傳統。
+@ ko=34.3-38.6 en=30.5-34.4 ja=34.6-38.5 zh-Hans=34.6-38.5
+ko: 폐쇄된 창고에 들어가서 몇 가지 물건을 찾아오면 되는데,
+en: You just need to go into a closed storage room and find some items.
+ja: 閉鎖されている倉庫から、いくつか指定されたものを取ってくるのよ。
+zh-Hans: 只要在废弃的仓库找到几个物品就行了。
+zh-Hant: 只要在廢棄的倉庫找到幾個物品就行了。
+@ ko=38.6-41.7 en=35.2-37.3 ja=39.4-42 zh-Hans=39.4-42
+ko: 저기 창고 보이지?
+en: You see that storage room, right?
+ja: ほら、あそこ。見えるでしょ？
+zh-Hans: 看到那边的仓库了吧？
+zh-Hant: 看到那邊的倉庫了吧？
+@ ko=42.5-46.6 en=37.6-41.9 ja=42-46.3 zh-Hans=42-46.3
+ko: 오래된 전통인 만큼 가끔 이상한 사고가 나기도 한데.
+en: Since it's an old tradition, sometimes strange accidents happen in there.
+ja: 長い伝統だから、時には妙な事故もあったみたいよ。
+zh-Hans: 历史如此久的传统，有时候会发生一些意外。
+zh-Hant: 歷史如此久的傳統，有時候會發生一些意外。
+@ ko=48.8-52.9 en=45.1-48.4 ja=48.7-53.4 zh-Hans=48.7-53.4
+ko: 하… 담력 테스트하기엔 딱 좋은 날씨인데.
+en: Ooh, isn't it perfect weather for the courage test?
+ja: わぁ、今日は絶好の肝試し日和ね。
+zh-Hans: 啊，今天的天气刚好适合胆量试炼呢。
+zh-Hant: 啊，今天的天氣剛好適合膽量試煉呢。
+@ ko=53.9-56.7 en=50.5-52.5 ja=54.1-56.4 zh-Hans=54.1-56.4
+ko: 아무튼 그러니까 조심하라고.
+en: Anyway, be careful.
+ja: まあ、とにかく気をつけてね。
+zh-Hans: 总之，你可要小心一点哦。
+zh-Hant: 總之，你可要小心一點哦。
+@ ko=56.7-62 en=52.7-57.8 ja=56.4-61.5 zh-Hans=56.4-61.5
+ko: 창고 안에서 죽은 소녀가 아직도 저 안에 남아있다는 소문도 있으니까.
+en: There is a rumour that a girl who died in the storage room long ago is still there.
+ja: 倉庫で死んじゃった女の子が、まだあの中にいるって噂もあるから。
+zh-Hans: 有传闻说，那个死在仓库里的女孩还阴魂不散。
+zh-Hant: 有傳聞說，那個死在倉庫裡的女孩還陰魂不散。
+@ ko=62.3-66.3 en=58.6-63.2 ja=62.6-66.2 zh-Hans=62.6-66.2
+ko: 그 소녀의 말을 듣지 않으면…
+en: If you don't listen to what she says...
+ja: その女の子の言うことを聞かないと…
+zh-Hans: 如果不听从她的指示……
+zh-Hant: 如果不聽從她的指示……
+@ ko=68.5-71.9 en=65-67.4 ja=67.4-70.8 zh-Hans=67.4-70.8
+ko: 뭐야? 내가 너무 겁을 줬나?
+en: Wait, did I scare you?
+ja: ちょっと脅かしすぎたかな。
+zh-Hans: 干嘛？我是不是吓到你了？
+zh-Hant: 幹嘛？我是不是嚇到你了？
+@ ko=73.5-76.5 en=69.4-72.9 ja=73.6-77.1 zh-Hans=73.6-77.1
+ko: 자, 이게 창고에서 찾아야 할 물건들이야.
+en: Here, these are the items you should find in the storage room.
+ja: はい、これを倉庫から持ってきてね。
+zh-Hans: 好，那么这些就是你要在仓库找到的物品。
+zh-Hant: 好，那麼這些就是你要在倉庫找到的物品。
+@ ko=76.5-79.9 en=73-75.6 ja=77.1-79.5 zh-Hans=77.1-79.5
+ko: 여기 그림에 맞는 물건들을 찾아오면 돼.
+en: Find the items that match the drawings.
+ja: ここに書かれているものを見つけてくればいいの。
+zh-Hans: 只要找到图上的物品回来就行了。
+zh-Hant: 只要找到圖上的物品回來就行了。
+
+[Intro02]
+@ ko=0.9-5.7 en=0.5-5.4 ja=0.5-5.5 zh-Hans=0.6-5.6
+ko: 테스트를 통과하려면 거기 그려진 거에 절반 이상은 찾아와야 해.
+en: To pass the test, you should find more than half of the items on the list.
+ja: そこに書いてあるものの半分以上探してきたら、テストは無事合格よ。
+zh-Hans: 如果想过关的话，你必须要找到一半以上的任务物品。
+zh-Hant: 如果想過關的話，你必須要找到一半以上的任務物品。
+@ ko=6.2-7.6 en=6-8 ja=6.3-8.2 zh-Hans=6.4-8.1
+ko: 제한시간은 5분이야.
+en: The time limit is 5 minutes.
+ja: 制限時間は5分。
+zh-Hans: 时间只有五分钟，
+zh-Hant: 時間只有五分鐘，
+@ ko=7.6-11.2 en=8-11 ja=8.2-11 zh-Hans=8.1-11.3
+ko: 남은 시간은 손목의 시계를 보면 알 수 있을 거야.
+en: The time remaining will be displayed on your watch.
+ja: 残り時間は腕時計でチェックしてね。
+zh-Hans: 剩下的时间你可以看手上的手表。
+zh-Hant: 剩下的時間你可以看手上的手錶。
+@ ko=11.4-14.6 en=12.3-14.5 ja=12.7-14.5 zh-Hans=12.7-14.7
+ko: 아, 그리고 이거.
+en: Oh, and this.
+ja: あ、あとこれ。
+zh-Hans: 啊，还有这个。
+zh-Hant: 啊，還有這個。
+
+[Intro03]
+@ ko=1.4-7.1 en=2.3-7.4 ja=1.8-7 zh-Hans=2.4-7.5
+ko: 흠, 어디 보자… 그럼 거의 다 설명한 것 같은데.
+en: Well, let's see... I guess I explained pretty much everything.
+ja: うーん、さて、説明はこれで終わりかな。
+zh-Hans: 我看看哦，我想我应该都讲完了吧。
+zh-Hant: 我看看哦，我想我應該都講完了吧。
+@ ko=7.1-11.8 en=8.6-11.9 ja=7-11.9 zh-Hans=8.6-12
+ko: 저기 창고 보이지? 이제 들어가 봐.
+en: You see that back door? You can go in now.
+ja: あそこから入ってね。それではスタート。
+zh-Hans: 你有看到那个后门吗？从那边进去吧。
+zh-Hant: 你有看到那個後門嗎？從那邊進去吧。
+@ ko=11.8-14.7 en=12.1-14.6 ja=12.3-14.6 zh-Hans=12.2-14.6
+ko: 그럼 행운을 빌어!
+en: Well, good luck!
+ja: じゃあ、頑張ってね！
+zh-Hans: 那么，祝福你了。
+zh-Hant: 那麼，祝福你了。
+
+[Idle01]
+@ ko=0-2.3 en=0.4-2.5 ja=0-2.4 zh-Hans=0-2.5
+ko: 아니, 오른손.
+en: No, your right hand.
+ja: ううん、右手。
+zh-Hans: 不是，伸出右手。
+zh-Hant: 不是，伸出右手。
+
+[Idle02]
+@ ko=0-3.5 en=0-3.2 ja=0-3.8 zh-Hans=0-3.4
+ko: 아니, 오른손 말고 왼손.
+en: No, your left hand.
+ja: ううん、右手じゃなくて左手。
+zh-Hans: 不是啦，给我你的左手。
+zh-Hant: 不是啦，給我你的左手。
+
+[HappyEnding]
+@ ko=0-2.8 en=1-2.9 ja=1.2-3.8 zh-Hans=1.1-2.9
+ko: 어디 한 번 볼까?
+en: Let me see.
+ja: どれどれ、いくつ見つけたかな。
+zh-Hans: 让我看看吧。
+zh-Hant: 讓我看看吧。
+@ ko=4.6-8.2 en=3.9-7.8 ja=4.3-8.2 zh-Hans=5.4-8.3
+ko: 내가 생각했던 것보다 많이 찾았네?
+en: Ooh, you found a lot more than I expected.
+ja: わー、思ったよりたくさん見つけたわね。
+zh-Hans: 你找的比我预期的还多呢。
+zh-Hant: 你找的比我預期的還多呢。
+@ ko=8.2-10.7 en=7.8-10.6 ja=8.3-10.5 zh-Hans=8.6-10.7
+ko: 좋아, 이거면 충분해.
+en: Great, these are good enough.
+ja: うーん、これなら十分。
+zh-Hans: 很好，这些就够了。
+zh-Hant: 很好，這些就夠了。
+@ ko=10.7-13.5 en=11-12.9 ja=10.5-13.7 zh-Hans=10.7-13.5
+ko: 너 보기보다 담력이 센데?
+en: You're braver than you look.
+ja: あなた、意外と度胸あるじゃん。
+zh-Hans: 你胆子比看起来还大呢。
+zh-Hant: 你膽子比看起來還大呢。
+@ ko=13.6-17 en=12.9-17.2 ja=13.9-17.1 zh-Hans=13.7-17.1
+ko: 넌 합격이야. 이제 돌아가도 좋아.
+en: You passed. Now you can go.
+ja: 合格。もう帰っていいよ。
+zh-Hans: 我宣布你合格了，你可以回去了。
+zh-Hant: 我宣布你合格了，你可以回去了。
+@ ko=18-19.5 en=18.6-19.8 ja=18.6-19.6
+ko: 아,
+en: Ah,
+ja: あ、
+@ ko=22.1-23.8 en=23-24.4 ja=23.2-24.6 zh-Hans=18.9-20.2
+ko: 그리고…
+en: and...
+ja: あとね…
+zh-Hans: 还有……
+zh-Hant: 還有……
+@ ko=25.6-28.4 en=25.3-28.4 ja=26.8-29.4 zh-Hans=26.1-28.4
+ko: 고마워, 정말.
+en: Thank you so much.
+ja: ありがとう、本当に。
+zh-Hans: 真的很谢谢你。
+zh-Hant: 真的很謝謝你。
+
+[BadEnding]
+@ ko=3.2-6.2 en=1.4-6.2 ja=1.4-6.7 zh-Hans=1.2-6
+ko: 어디… 이게 뭐야?
+en: Let me see... What is this?
+ja: さて… え、なにこれ。
+zh-Hans: 让我看看…… 这啥？
+zh-Hant: 讓我看看…… 這啥？
+@ ko=7.6-10.1 en=8.2-10.4 ja=7.5-10.4 zh-Hans=8.1-10
+ko: 정말 실망인걸?
+en: I'm so disappointed.
+ja: はっ、がっかりだわ。
+zh-Hans: 真的对你很失望。
+zh-Hant: 真的對你很失望。
+@ ko=10.3-13.7 en=11.6-13.7 ja=11.2-13.9 zh-Hans=10-13.8
+ko: 내가 사람을 한참 잘못 봤군.
+en: Did I misjudge you?
+ja: どうやら見込み違いだったみたい。
+zh-Hans: 可恶，我真是看错人了。
+zh-Hant: 可惡，我真是看錯人了。
+@ ko=14.9-18.7 en=14.2-18.5 ja=14.3-19 zh-Hans=15.2-18.4
+ko: 이렇게 또 1년을 기다려야 하는 건가?
+en: Do I have to wait another year for someone to come along?
+ja: はぁ、また一年待たなきゃならないの？
+zh-Hans: 难道我还要再等待一年吗？
+zh-Hant: 難道我還要再等待一年嗎？
+@ ko=19.3-21.9 en=20.4-22.2 ja=20.1-22.3 zh-Hans=19.7-22.1
+ko: 너도 여기가 끝이야.
+en: This is it for you.
+ja: もうあなたに用はないわ。
+zh-Hans: 你也到此结束了。
+zh-Hant: 你也到此結束了。
+@ ko=22.6-24.8 en=22.6-24.6 ja=22.7-25 zh-Hans=22.8-24.8
+ko: 잘 가.
+en: Bye.
+ja: さようなら。
+zh-Hans: 好走。
+zh-Hant: 好走。
+
+[Timeover]
+@ ko=0-4.6 en=0-4.5 ja=0-4.8 zh-Hans=0-4.8
+ko: 야, 이제 시간 다 됐어. 많이 찾았어?
+en: Hey! Time's up! Did you find a lot?
+ja: おい、もう時間だよ。たくさん見つけたかな？
+zh-Hans: 喂，时间快到了，找到很多了吗？
+zh-Hant: 喂，時間快到了，找到很多了嗎？
+@ ko=5.8-8.8 en=5.5-8.8 ja=5.8-8.6 zh-Hans=5.5-8.6
+ko: 그럼 지금부터 열을 센다.
+en: Now, I'll count backwards from ten.
+ja: 今から10数えまーす。
+zh-Hans: 那我要倒数十秒了哟。
+zh-Hant: 那我要倒數十秒了喲。
+@ ko=9.5-10.7 en=9.7-10.6 ja=9.5-10.6 zh-Hans=8.6-9.5
+ko: 10
+en: Ten
+ja: 10
+zh-Hans: 十
+zh-Hant: 十
+@ ko=10.7-11.9 en=10.6-11.8 ja=10.6-12.3 zh-Hans=9.5-10.4
+ko: 9
+en: Nine
+ja: 9
+zh-Hans: 九
+zh-Hant: 九
+@ ko=11.9-13.2 en=11.8-13 ja=12.3-13.4 zh-Hans=10.4-11.7
+ko: 8
+en: Eight
+ja: 8
+zh-Hans: 八
+zh-Hant: 八
+@ ko=13.2-14.6 en=13-14.5 ja=13.4-15.3 zh-Hans=11.7-13
+ko: 7
+en: Seven
+ja: 7
+zh-Hans: 七
+zh-Hant: 七
+@ ko=14.6-16.2 en=14.5-16 ja=15.3-16.3 zh-Hans=13-14.4
+ko: 6
+en: Six
+ja: 6
+zh-Hans: 六
+zh-Hant: 六
+@ ko=16.2-17.5 en=16-17.5 ja=16.3-18.1 zh-Hans=14.4-15.8
+ko: 5
+en: Five
+ja: 5
+zh-Hans: 五
+zh-Hant: 五
+@ ko=17.5-19 en=17.5-18.9 ja=18.1-19.2 zh-Hans=15.8-17.5
+ko: 4
+en: Four
+ja: 4
+zh-Hans: 四
+zh-Hant: 四
+@ ko=19-20.6 en=18.9-20.4 ja=19.2-21.1 zh-Hans=17.5-19
+ko: 3
+en: Three
+ja: 3
+zh-Hans: 三
+zh-Hant: 三
+@ ko=20.6-22 en=20.4-21.9 ja=21.1-22.2 zh-Hans=19-20.5
+ko: 2
+en: Two
+ja: 2
+zh-Hans: 二
+zh-Hant: 二
+@ ko=22-23.6 en=21.9-23.5 ja=22.2-24 zh-Hans=20.5-21.9
+ko: 1
+en: One
+ja: 1
+zh-Hans: 一
+zh-Hant: 一
+@ ko=23.6-25.8 en=23.5-25.4 ja=24-25.6 zh-Hans=21.9-25.6
+ko: 땡!
+en: Zero!
+ja: 0
+zh-Hans: 零，时间到。
+zh-Hant: 零，時間到。
