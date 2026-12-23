@@ -1,6 +1,6 @@
 # wd-courage
 
-Mouse & keyboard mod for White Day VR: Courage Test.
+Mouse & keyboard mod for [White Day VR: Courage Test](https://store.steampowered.com/app/1442650/White_Day_VR_The_Courage_Test/).
 
 Extract into the game folder and launch through Steam as normal.
 
